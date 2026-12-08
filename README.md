@@ -1,4 +1,5 @@
-## Hi there 👋
+![Polish Cow](./dancing-polish-cow.gif)
+
 
 <!--
 **kxk892/kxk892** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
